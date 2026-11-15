@@ -22,3 +22,16 @@ def rooms_message():
     6.back to the main menu
     
     """
+
+def update_message():
+    return """
+    ===update room===
+    1.update name
+    2.update difficulty
+    3.update duration
+    4.update minimum players
+    5.update max plyers
+    6.update price
+    please choose:
+
+    """

@@ -6,13 +6,13 @@ def create_files():
             ...
     except FileNotFoundError:
         with open("bookings.json","w",encoding="utf-8") as js:
-            json.dump([],js,indent=2,ensure_ascii=False)
+            json.dump([],js,indent=2)
     try:
         with open("rooms.json","r",encoding="utf-8") as js:
             ...
     except FileNotFoundError:
         with open("rooms.json","w",encoding="utf-8") as js:
-            json.dump([],js,indent=2,ensure_ascii=False)
+            json.dump([],js,indent=2)
 
 def fetch_booking_from_json():
     with open("bookings.json","r",encoding="utf-8") as js:
@@ -29,11 +29,16 @@ def add_to_rooms(room):
     data = fetch_rooms_from_json()
     data.append(room)
     with open("rooms.json","w",encoding="utf-8") as js:
-        json.dump(data,js)
+        json.dump(data,js,indent=2)
     
 def add_to_booking(booking):
     data = fetch_booking_from_json()
     data.append(booking)
     with open("bookings.json","w",encoding="utf-8") as js:
-        json.dump(data,js)
+        json.dump(data,js,indent=2)
+
+def update_file(data):
+    with open("rooms.json","w",encoding="utf-8") as js:
+        json.dump(data,js,indent=2)
+    
     
