@@ -1,0 +1,39 @@
+import json
+
+def create_files():
+    try:
+        with open("bookings.json","r",encoding="utf-8") as js:
+            ...
+    except FileNotFoundError:
+        with open("bookings.json","w",encoding="utf-8") as js:
+            json.dump([],js,indent=2,ensure_ascii=False)
+    try:
+        with open("rooms.json","r",encoding="utf-8") as js:
+            ...
+    except FileNotFoundError:
+        with open("rooms.json","w",encoding="utf-8") as js:
+            json.dump([],js,indent=2,ensure_ascii=False)
+
+def fetch_booking_from_json():
+    with open("bookings.json","r",encoding="utf-8") as js:
+            data = json.load(js)
+            return data
+
+
+def fetch_rooms_from_json():
+    with open("rooms.json","r",encoding="utf-8") as js:
+            data = json.load(js)
+            return data
+
+def add_to_rooms(room):
+    data = fetch_rooms_from_json()
+    data.append(room)
+    with open("rooms.json","w",encoding="utf-8") as js:
+        json.dump(data,js)
+    
+def add_to_booking(booking):
+    data = fetch_booking_from_json()
+    data.append(booking)
+    with open("bookings.json","w",encoding="utf-8") as js:
+        json.dump(data,js)
+    
