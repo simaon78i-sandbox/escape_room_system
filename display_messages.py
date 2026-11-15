@@ -35,3 +35,18 @@ def update_message():
     please choose:
 
     """
+
+def bookings_manager():
+    return """
+    ===bookings manager===
+    1.create new booking
+    2.show all bookings
+    3.search booking by id
+    4.search booking by client
+    5.show bookings by date
+    6.update booking by id
+    7.cancel booking
+    8.back to the main menu
+    please choose: 
+    
+    """

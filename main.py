@@ -1,6 +1,6 @@
 import display_messages
 import rooms_manager
-import invitations_manager
+import bookings_manager
 import storage
 
 def main():
@@ -11,7 +11,7 @@ def main():
             case "1":
                 rooms_manager.manage_rooms()
             case "2":
-                ...
+                bookings_manager.manage_invitations()
             case "3":
                 ...
             case "4":
