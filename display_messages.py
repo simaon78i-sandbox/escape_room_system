@@ -50,3 +50,13 @@ def bookings_manager():
     please choose: 
     
     """
+
+def update_booking_message():
+    return """
+    ===update booking===
+    1.update date
+    2.update start hour
+    3.update num of players
+    please choose:
+
+    """

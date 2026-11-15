@@ -54,7 +54,6 @@ def show_room_by_id(id_choice):
         print(f"error:{e}")
     else:
         print(display_rooms([room]))
-        return room,room_idx
 
 def add_new_room(room_details):
     try:
@@ -83,7 +82,7 @@ def update_room_details():
     room = ""
     room_idx = ""
     try:
-        room,room_idx = show_room_by_id(room_id)
+        room,room_idx = validation.validate_room_id(room_id)
     except ValueError as e:
         print(f"error:{e}")
     else:
@@ -136,7 +135,7 @@ def update_num_value(room,user_choice):
 
 def update_room_status():
     room_id = input("enter room id")
-    room,room_idx = show_room_by_id(room_id)
+    room,room_idx = validation.validate_room_id(room_id)
     room["is_active"] = not room["is_active"]
     rooms = storage.fetch_rooms_from_json()
     rooms.pop(room_idx)

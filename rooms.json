@@ -3,11 +3,11 @@
     "room_id": "R001",
     "name": "The Lab",
     "difficulty": "Easy",
-    "duration": "186",
+    "duration": 60,
     "min_players": 2,
     "max_players": 8,
     "price_per_player": 80,
-    "is_active": false
+    "is_active": true
   },
   {
     "room_id": "R002",

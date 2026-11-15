@@ -37,8 +37,13 @@ def add_to_booking(booking):
     with open("bookings.json","w",encoding="utf-8") as js:
         json.dump(data,js,indent=2)
 
-def update_file(data):
+def update_file(rooms):
     with open("rooms.json","w",encoding="utf-8") as js:
-        json.dump(data,js,indent=2)
+        json.dump(rooms,js,indent=2)
+
+def update_bookings(bookings):
+    with open("bookings.json","w",encoding="utf-8") as js:
+        json.dump(bookings,js,indent=2)
+
     
     

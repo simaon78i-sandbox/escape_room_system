@@ -3,12 +3,12 @@
         "booking_id": "B001",
         "customer_name": "David Cohen",
         "room_id": "R001",
-        "booking_date": "2026-11-14",
-        "start_time": "10:00",
-        "players": 4,
+        "booking_date": "2026-11-16",
+        "start_time": "10:30",
+        "players": "5",
         "total_price": 320.0,
-        "status": "Active",
-        "cancellation_fee": 0.0
+        "status": "Cancelled",
+        "cancellation_fee": 80.0
     },
     {
         "booking_id": "B002",
