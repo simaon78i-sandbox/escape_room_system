@@ -20,7 +20,12 @@
 this project is under MIT LICENSE and you welcome 
 to clone/fork it for your own use
 ## to compile the program use:
+### PowerShell:
 ``` 
 python main.py
+```
+### Bash
+```
+python3 main.py
 ```
 ### creator : Shimon Ifrach
