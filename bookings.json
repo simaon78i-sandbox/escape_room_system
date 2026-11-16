@@ -130,5 +130,27 @@
     "total_price": 432.0,
     "status": "Active",
     "cancellation_fee": 0.0
+  },
+  {
+    "booking_id": "B013",
+    "customer_name": "blah2",
+    "room_id": "R001",
+    "booking_date": "2028-02-29",
+    "start_time": "12:00",
+    "players": 5,
+    "total_price": 360.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
+  },
+  {
+    "booking_id": "B014",
+    "customer_name": "blah4",
+    "room_id": "R001",
+    "booking_date": "2027-11-30",
+    "start_time": "12:00",
+    "players": 5,
+    "total_price": 360.0,
+    "status": "Active",
+    "cancellation_fee": 0.0
   }
 ]

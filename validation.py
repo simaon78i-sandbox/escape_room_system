@@ -96,6 +96,14 @@ def validate_date_format(date,time):
         hour,minutes = time.split(":")
     except ValueError:
         raise ValueError("invalid date format! ")
+    not_valid_february = (month=="02" and int(year) % 4 ==0 and day>"29")\
+        or (month == "02" and day>"28" and not int(year) % 4 ==0)
+    not_valid_shorter_months = day>"30" and (month=="4" or month=="6" or month=="9" or month=="11")
+    if month>"12" or day>"31" or hour>"23" or hour<"0"\
+         or minutes>"59" or minutes<"0" or not_valid_february\
+             or not_valid_shorter_months:
+        raise ValueError("invalid date format! ")
+    
     cure_date,cur_time = CURRENT_DATE.split()
     cur_year,cur_month,cur_day = cure_date.split("-")
     hour,minutes = time.split(":")
