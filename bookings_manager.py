@@ -193,6 +193,9 @@ def cancel_booking(bookings):
         booking,booking_idx = validation.validate_booking_id(booking_id)
     except ValueError as e:
         print(f"error:{e}")
+    if booking["status"]== "Cancelled":
+        print("cannot cancale a cancelled booking")
+        return
     else:
         booking["status"] = "Cancelled"
         booking["cancellation_fee"] = calculate_fee(booking)
