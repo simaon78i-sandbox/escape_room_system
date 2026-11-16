@@ -2,6 +2,7 @@ import display_messages
 import rooms_manager
 import bookings_manager
 import storage
+import reports_manager
 
 def main():
     user_choice = ""
@@ -13,7 +14,7 @@ def main():
             case "2":
                 bookings_manager.manage_invitations()
             case "3":
-                ...
+                reports_manager.manage_reports()
             case "4":
                 ...
             case _:

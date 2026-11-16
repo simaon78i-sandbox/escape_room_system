@@ -81,8 +81,7 @@ def validate_activity_hours(rooms,time,room_id):
         numeric_hour = int(hour)+numeric_minutes+duration
     except ValueError:
         raise ValueError("time in wrong format! ")
-    if int(hour) <10 or (int(hour)==10 and int(minutes)==0) or\
-          numeric_hour>22:
+    if int(hour) <10 or numeric_hour>22:
           raise ValueError("the escape room is available only between 10:00-22:00! ")
 
 def validate_room_legal(rooms,room_id):

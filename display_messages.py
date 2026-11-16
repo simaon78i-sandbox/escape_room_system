@@ -60,3 +60,21 @@ def update_booking_message():
     please choose:
 
     """
+
+def reports_manager():
+    display = """
+    ===Reports===
+
+    1.total active bookings
+    2.total canceled bookings
+    3.total income from active bookings
+    4.total fee from canceled bookings
+    5.most popular room
+    6.number of bookings in each room
+    7.percentage of capacity in a specific room
+    8.back to the main menu
+
+    please choose:
+    
+    """
+    return display
