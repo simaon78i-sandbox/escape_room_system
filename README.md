@@ -11,7 +11,7 @@
 ### with automatic check for room availability
 ### hours of action and etc.
 
-### Reports:
+## Reports:
 ### Reports system enables to get reports
 ### about specific rooms, see the status of orders
 ### most popular rooms, total amount of income
@@ -19,4 +19,8 @@
 
 this project is under MIT LICENSE and you welcome 
 to clone/fork it for your own use
+## to compile the program use:
+``` 
+python main.py
+```
 ### creator : Shimon Ifrach
