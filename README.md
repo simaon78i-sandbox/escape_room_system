@@ -1,5 +1,5 @@
 # this is an escape room managing system
-# the system gas three main responsibilities
+# the system has three main responsibilities
 # which are,Rooms,Bookings,Reports
 
 ## Rooms:
